@@ -41,6 +41,8 @@ The old `system/bulletproof.sh` path forwards to the more accurately named DNF d
 
 ## Standalone projects
 
+- [GNS3 on RHEL 9](https://github.com/apakoning/gns3-rhel): GNS3 installation, executable discovery, emulator builds, QEMU/KVM, VNC and live Wireshark capture. See the [network simulator reference](network/Networking-Simulator/README.md).
+
 - [Linux System Inventory](https://github.com/apakoning/linux-system-inventory): hardware, software, networking and service reports. This replaces the divergent copy previously in `diagnostics/`.
 - [Network Analyzer](https://github.com/apakoning/network-analyzer): CSV network collection, analysis and graphs. The old folder now contains a migration pointer.
 - [Termcap Auto Wizard](https://github.com/apakoning/TermcapAutoWizard): terminal-aware manual-page colour settings.
