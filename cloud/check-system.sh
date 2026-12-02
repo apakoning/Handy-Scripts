@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: An earlier RHEL cloud and DevOps tool checklist. Reports installed and missing commands and suggests installation steps.
 
 echo -e "\n🔎 **RHEL 9 System Readiness Check for AWS, Azure, DevOps, RHCSA**\n"
 
