@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # Purpose: Mirrors files between mounted drives. Shows a safe preview by default; --apply copies files and deletes destination files absent from the source.
-# Mirror between mounted filesystems; preview unless --apply is explicit.
 set -euo pipefail
 SRC="${BACKUP_SOURCE:-/mnt/HDD4TB}"
 DEST="${BACKUP_DESTINATION:-/mnt/Backup4TB}"
