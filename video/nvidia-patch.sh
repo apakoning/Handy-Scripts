@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: Third-party NVIDIA driver patch retained for reference. Modifies driver libraries to change NVENC session limits; review its origin and risks before using.
 # halt on any error for safety and proper pipe handling
 set -euo pipefail ; # <- this semicolon and comment make options apply
 # even when script is corrupt by CRLF line terminators (issue #75)
