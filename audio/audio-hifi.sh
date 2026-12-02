@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Purpose: Temporarily stops desktop audio services for direct ALSA playback through a detected Khadas Tea device. Use --restore to restart PipeWire.
 set -euo pipefail
 case "${1:-}" in
   --restore) systemctl --user start pipewire.socket pipewire-pulse.socket wireplumber.service; exit 0 ;;
