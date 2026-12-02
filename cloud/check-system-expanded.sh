@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: An expanded cloud and DevOps checklist that also covers code-quality tools. Reports availability and suggestions without installing software.
 
 echo -e "\n🔎 **RHEL 9 System Readiness Check for AWS, Azure, DevOps, RHCSA**\n"
 
