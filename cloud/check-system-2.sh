@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: Checks whether cloud, container and DevOps tools are installed on RHEL. Prints missing tools and suggested install commands; it does not install them.
 
 tools=(
     aws az terraform packer ansible kubectl kubeadm helm
