@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Purpose: Checks or installs DaVinci Resolve dependencies on RHEL 9, with optional NVIDIA setup. Use --check-only to inspect without installing.
 set -euo pipefail
 
 # resolve_rhel95_setup.sh
