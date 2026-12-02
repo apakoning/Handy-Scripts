@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/apakoning/Handy-Scripts/actions/workflows/checks.yml/badge.svg)](https://github.com/apakoning/Handy-Scripts/actions/workflows/checks.yml)
 
-Practical Bash utilities from Linux workstation administration, infrastructure troubleshooting and local automation. The collection includes focused tools and documented, environment-specific helpers.
+A collection of practical Bash scripts for Linux administration and troubleshooting. The tools help with everyday tasks such as checking installed utilities, inspecting hardware, testing DNS, managing local services, and preparing backups. Some scripts only report information, while others change system settings and should be reviewed before use.
 
 ## Start here
 
