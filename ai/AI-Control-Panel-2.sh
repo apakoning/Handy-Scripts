@@ -1,5 +1,23 @@
 #!/usr/bin/env bash
 
+# AI Control Panel — local AI service manager
+#
+# What it does:
+# Provides a single menu for managing three AI applications on this Linux PC:
+# - Ollama: runs local language models that can answer prompts.
+# - Open WebUI: provides a browser-based chat interface for those models.
+# - ComfyUI: provides a visual interface for AI image-generation workflows.
+#
+# Why use it:
+# Instead of remembering separate terminal commands, use this panel to check
+# whether each application is running, start or stop it, and open its interface.
+# It is a local service launcher, not an AI model or installer.
+#
+# Before running:
+# The script assumes specific installation directories and localhost ports.
+# Check COMFY_DIR, OPENWEBUI_VENV and the URL/port settings below. Starting or
+# stopping services changes running processes; it does not install the apps.
+#
 # No strict-mode booby traps. We want the UI to stay alive.
 set -o pipefail
 
