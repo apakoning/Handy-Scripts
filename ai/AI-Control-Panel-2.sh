@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 
-# AI Control Panel — local AI service manager
+# AI Control Panel — local AI service manager (developed on RHEL)
 #
 # What it does:
-# Provides a single menu for managing three AI applications on this Linux PC:
+# Developed and used on Red Hat Enterprise Linux (RHEL). Provides a single
+# menu for managing three AI applications on this workstation:
 # - Ollama: runs local language models that can answer prompts.
 # - Open WebUI: provides a browser-based chat interface for those models.
 # - ComfyUI: provides a visual interface for AI image-generation workflows.
