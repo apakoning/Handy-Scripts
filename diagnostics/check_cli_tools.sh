@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: An older, more verbose checklist showing which Linux command-line programs are available. Makes no system changes.
 echo "Checking for installed CLI tools..."
 echo "------------------------------------"
 command -v inxi &> /dev/null && echo '✅ inxi is installed' || echo '❌ inxi is NOT installed'
