@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: Installs modern command-line utilities on RHEL-oriented systems. Uses sudo to change repositories and packages; review before running.
 
 # Auto-installer for modern CLI tools (RHEL 8/9 compatible)
 # Tools: bat, fd, ripgrep (rg), bottom, fzf, dust, tldr, delta
