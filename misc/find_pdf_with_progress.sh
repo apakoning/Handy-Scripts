@@ -3,7 +3,7 @@
 #This is a Bash script for RHEL that:
 #searches all mounted real drives
 #skips fake/system filesystems like /proc, /sys, etc.
-#looks for Companions Along The Way.pdf
+#looks for the filename supplied as its argument (not a hard-coded PDF)
 #shows a live progress bar
 #prints any matches it finds
 
