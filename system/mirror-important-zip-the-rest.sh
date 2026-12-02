@@ -1,4 +1,5 @@
 #!/bin/bash
+# Purpose: Downloads and mirrors a predefined collection of software source repositories for local reference. May use substantial disk space and bandwidth.
 
 # Set storage path to ~/storage/downloads/Mirrors/DevOps
 STORAGE_PATH="$HOME/storage/downloads/Mirrors/DevOps"
