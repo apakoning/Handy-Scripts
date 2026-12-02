@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Purpose: Searches mounted drives for a supplied filename, ignoring letter case, and displays progress during the scan.
 #This is a Bash script for RHEL that:
 #searches all mounted real drives
 #skips fake/system filesystems like /proc, /sys, etc.
