@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # Purpose: Measures response times from selected DNS servers with five queries each. Useful for a quick comparison, not a comprehensive benchmark.
-# Query configured resolvers five times each; this is not a comprehensive DNS benchmark.
 set -uo pipefail
 if [[ "${1:-}" == --help ]]; then echo "Usage: $0 [DOMAIN [DNS_SERVER...]]"; exit 0; fi
 command -v dig >/dev/null || { echo "dig is required (bind-utils on RHEL)." >&2; exit 1; }
