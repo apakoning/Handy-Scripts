@@ -1,4 +1,6 @@
 #!/bin/bash
+# Checks whether a selection of useful Linux command-line programs is installed.
+# Prints an Installed or Missing result for each; does not install anything.
 
 tools=(
     inxi neofetch btop htop nvtop glances
